@@ -1,8 +1,8 @@
 # WME Circle
 
-🌐 **Languages:** [English](#english) | [Русский](#русский)
+[![Install from Greasy Fork](https://img.shields.io/badge/Install%20from-Greasy%20Fork-670000?style=for-the-badge&logo=greasyfork&logoColor=white)](https://greasyfork.org/en/scripts/609380-wme-circle)
 
----
+🌐 **Languages:** [English](#english) | [Русский](#русский)
 
 ## English
 
@@ -28,8 +28,11 @@
 ### 🚀 Installation
 
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) browser extension.
-2. Create a new userscript in Tampermonkey and paste the contents of `WME Circle_4.js` (or install directly from the raw `.user.js` file in this repository).
-3. Save the script and reload the **Waze Map Editor**.
+2. Click the button below to install the script from Greasy Fork:
+
+[![Install WME Circle](https://img.shields.io/badge/Install%20Script-Greasy%20Fork-28a745?style=for-the-badge)](https://greasyfork.org/en/scripts/609380-wme-circle)
+
+3. Reload the **Waze Map Editor**.
 
 ### 🛠️ Usage (Junction Box Check)
 
@@ -77,8 +80,11 @@ For roundabouts with irregular or complex shapes, consider using the **WME Perfe
 ### 🚀 Установка
 
 1. Установите расширение [Tampermonkey](https://www.tampermonkey.net/) для вашего браузера.
-2. Создайте новый скрипт в Tampermonkey и вставьте код из файла `WME Circle_4.js` (или установите напрямую по прямой ссылке на `.user.js` из репозитория).
-3. Сохраните скрипт и обновите страницу **Waze Map Editor**.
+2. Нажмите на кнопку ниже, чтобы установить скрипт с Greasy Fork:
+
+[![Установить WME Circle](https://img.shields.io/badge/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C%20%D1%81%D0%BA%D1%80%D0%B8%D0%BF%D1%82-Greasy%20Fork-28a745?style=for-the-badge)](https://greasyfork.org/ru/scripts/609380-wme-circle)
+
+3. Обновите страницу **Waze Map Editor**.
 
 ### 🛠️ Использование (Проверка Junction Box)
 
