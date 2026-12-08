@@ -4,6 +4,10 @@
 
 🌐 **Languages:** [English](#english) | [Русский](#русский)
 
+| Screenshot |
+| :---: |
+| <a href="https://raw.githubusercontent.com/Autotourist/WME-Circle/a6306cf040266e09f2fe0d9e4d2f5749dc1e240f/WME_Circle.png"><img src="https://raw.githubusercontent.com/Autotourist/WME-Circle/a6306cf040266e09f2fe0d9e4d2f5749dc1e240f/WME_Circle.png" width="100%"></a> |
+
 ## English
 
 ### 📌 Overview
