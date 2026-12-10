@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME Circle
 // @namespace    https://github.com/Autotourist/WME-Circle
-// @version      2026.06.01
+// @version      2026.12.08.1
 // @license      GPL-3.0-or-later
 // @author       Autotourist
 // @description  Visual assistant for checking Junction Boxes in Waze Map Editor
