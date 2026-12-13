@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME Circle
 // @namespace    https://github.com/Autotourist/WME-Circle
-// @version      2026.12.08.1
+// @version      2026.12.13.1
 // @license      GPL-3.0-or-later
 // @author       Autotourist
 // @description  Visual assistant for checking Junction Boxes in Waze Map Editor
@@ -29,6 +29,8 @@
             scale: "Scale",
             footer: "Circle is fixed in the center.",
             labelText: "Check Intersection",
+            moreScripts: "More scripts by Autotourist ↗",
+            profileUrl: "https://greasyfork.org/en/users/1670546-autotourist",
             dir: "ltr"
         },
         ru: {
@@ -38,6 +40,8 @@
             scale: "Масштаб",
             footer: "Круг зафиксирован в центре экрана.",
             labelText: "Перекрёсток проверки",
+            moreScripts: "Другие скрипты от Autotourist ↗",
+            profileUrl: "https://greasyfork.org/ru/users/1670546-autotourist",
             dir: "ltr"
         },
         he: {
@@ -47,6 +51,8 @@
             scale: "קנה מידה",
             footer: "העיגול מקובע למרכז המסך.",
             labelText: "צומת בדיקה",
+            moreScripts: "סקריפטים נוספים מאת Autotourist ↗",
+            profileUrl: "https://greasyfork.org/en/users/1670546-autotourist",
             dir: "rtl"
         }
     };
@@ -185,6 +191,9 @@
                     <input type="range" id="circle_scale_slider" min="20" max="400" value="${settings.scale}" style="width:100%;">
                 </div>
                 <p style="font-size:10px; color:#666; margin-top:15px;">${t.footer}</p>
+                <div style="margin-top:14px; padding-top:10px; border-top:1px solid #e0e0e0; text-align:center; font-size:11.5px;">
+                    <a id="circle_author_link" href="${t.profileUrl}" target="_blank" rel="noopener noreferrer" style="color:#1e88e5; text-decoration:none; font-weight:500;">${t.moreScripts}</a>
+                </div>
             </div>
         `;
     }
@@ -200,6 +209,10 @@
             $('#circle_scale_val').text(this.value);
             updateView();
         });
+        $('#circle_author_link').hover(
+            function() { $(this).css('text-decoration', 'underline'); },
+            function() { $(this).css('text-decoration', 'none'); }
+        );
     }
 
     function injectTab() {
